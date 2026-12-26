@@ -15,4 +15,3 @@
 
 - No `eval` or dynamic code execution.
 - No runtime dependencies.
-- Regular dependency audits via Dependabot.
